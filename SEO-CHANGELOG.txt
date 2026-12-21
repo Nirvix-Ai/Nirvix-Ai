@@ -1,0 +1,4 @@
+Original app files retained: package.json, manifest.json, service-worker.js.
+Modified minimally: index.html (SEO head metadata only), server.js (explicit GET routes only).
+Added: founder.html, robots.txt, sitemap.xml, Google verification HTML, seo-assets/*, README-SEO-DEPLOY-HI.txt.
+No database, environment variables, API handlers, app UI, or business logic intentionally changed.
