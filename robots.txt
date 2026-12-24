@@ -1,5 +1,3 @@
-
 User-agent: *
 Allow: /
-
 Sitemap: https://nirvix-ai-wrhs.onrender.com/sitemap.xml
